@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Assignment 16: Select, Textarea and Buttons</title>
+</head>
+<body>
+
+    <!-- Form container to hold the input elements -->
+    <form action="#" method="post">
+
+        <!-- Label and Dropdown (<select>) for Course selection -->
+        <label for="course">Course:</label>
+        <select id="course" name="course">
+            <!-- First option is selected by default, matching the output image -->
+            <option value="ece" selected>ECE</option>
+            <option value="cse">CSE</option>
+            <option value="eee">EEE</option>
+            <option value="mech">MECH</option>
+        </select>
+        
+        <!-- Line breaks for vertical spacing -->
+        <br><br>
+
+        <!-- Label for the multi-line text area -->
+        <label for="feedback">Feedback:</label><br>
+        
+        <!-- Multi-line text box with placeholder text and size attributes -->
+        <textarea id="feedback" name="feedback" rows="4" cols="40" placeholder="Write here..."></textarea>
+        
+        <br><br>
+
+        <!-- Submit button: Sends the form data to the server -->
+        <button type="submit">Submit</button>
+
+        <!-- Reset button: Clears all fields back to their default values -->
+        <button type="reset">Reset</button>
+
+        <!-- Standard button: Used for custom actions (e.g., via JavaScript) -->
+        <button type="button" onclick="alert('Button Clicked!')">Click Me</button>
+
+    </form>
+
+</body>
+</html>
