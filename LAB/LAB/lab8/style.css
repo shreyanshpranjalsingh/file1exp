@@ -1,0 +1,22 @@
+
+
+.box{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+.main-box{
+    background-color: rgba(184, 180, 180, 0.575);
+  
+
+}
+.img-box{
+    background-color:blue;
+    width: 100px;
+    height: 100px;
+    border: 1px solid blue;
+    border-radius: 50px ;
+
+    
+}
+
