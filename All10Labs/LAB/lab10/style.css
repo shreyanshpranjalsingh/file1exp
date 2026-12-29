@@ -1,0 +1,43 @@
+
+body {
+    margin: 0;
+    font-family: Arial;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: black;
+    color: white;
+    padding: 10px;
+    flex-wrap: wrap;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+    margin: 8px;
+}
+
+#menu, label {
+    display: none;
+}
+
+@media (max-width: 768px) {
+    label {
+        display: block;
+        cursor: pointer;
+    }
+
+    .links {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    #menu:checked ~ .links {
+        display: flex;
+    }
+}
